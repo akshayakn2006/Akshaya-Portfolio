@@ -4,7 +4,7 @@ Welcome to my personal portfolio repository! This website showcases my skills, p
 
 🌐 **Live Portfolio:** [Visit My Portfolio](https://akshayakn2006.github.io/Akshaya-Portfolio/)
 
-## 👋 About Me
+##  About Me
 
 Hi! I'm **Akshaya KN**, an aspiring web developer passionate about creating responsive, user-friendly and visually appealing websites.
 
