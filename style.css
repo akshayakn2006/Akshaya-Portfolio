@@ -198,7 +198,7 @@ font-size:38px;
 html{
     scroll-behavior:smooth;
 }
-//about me
+
 /* ABOUT SECTION */
 
 .about{
@@ -248,7 +248,7 @@ display:flex;
 gap:15px;
 flex-wrap:wrap;
 }
-//line
+
 .section-tag{
     display:flex;
     align-items:center;
@@ -279,7 +279,7 @@ flex-wrap:wrap;
     letter-spacing:3px;
     text-transform:uppercase;
 }
-//profile
+
 
 
 .about-buttons{
@@ -310,7 +310,7 @@ flex-wrap:wrap;
 .link-btn i{
     font-size:18px;
 }
-//skills 
+
 /* ===== Skills Section ===== */
 
 .skills-grid{
@@ -431,6 +431,13 @@ flex-wrap:wrap;
     margin-bottom:20px;
 }
 
+.cert-card h3 {
+    font-size: 24px;
+    line-height: 1.4;
+    color: #38bdf8;
+    margin-bottom: 20px;
+}
+
 .cert-card p{
     color:#cbd5e1;
     letter-spacing:2px;
@@ -518,141 +525,169 @@ flex-wrap:wrap;
     border-radius:20px;
     padding:35px;
 }
-/*contact*/
-/* CONTACT SECTION */
 
-.contact-container{
-    display:flex;
-    justify-content:space-between;
-    gap:100px;
-    margin-top:60px;
+/* ===== CONTACT SECTION ===== */
+
+.contact-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 100px;
+    margin-top: 60px;
 }
 
-.contact-info{
-    flex:1;
+.contact-info {
+    flex: 1;
 }
 
-.contact-content{
-    flex:1;
+.contact-content {
+    flex: 1;
 }
 
-.contact-item{
-    margin-bottom:45px;
+.contact-item {
+    margin-bottom: 45px;
 }
 
-.contact-item h4{
-    color:#38bdf8;
-    font-size:13px;
-    letter-spacing:4px;
-    margin-bottom:12px;
+.contact-item h4 {
+    color: #38bdf8;
+    font-size: 13px;
+    letter-spacing: 4px;
+    margin-bottom: 12px;
 }
 
-.contact-item p{
-    font-size:24px;
-    color:white;
+.contact-item p {
+    font-size: 24px;
+    color: white;
 }
 
-.status{
-    color:#22c55e;
+/* Email and Phone Links */
+
+.contact-item a {
+    color: inherit;
+    text-decoration: none;
+    transition: 0.3s ease;
 }
 
-.contact-content h2{
-    font-size:48px;
-    line-height:1.2;
-    margin-bottom:25px;
+.contact-item a:hover {
+    color: #38bdf8;
 }
 
-.contact-content p{
-    color:#cbd5e1;
-    font-size:20px;
-    line-height:1.8;
-    margin-bottom:35px;
+.status {
+    color: #22c55e;
 }
 
-.contact-btn{
-    display:inline-block;
-    padding:16px 40px;
-    background:#38bdf8;
-    color:white;
-    text-decoration:none;
-    border-radius:50px;
-    font-size:18px;
-    font-weight:600;
-    transition:.3s;
+.contact-content h2 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 25px;
 }
 
-.contact-btn:hover{
-    transform:translateY(-5px);
+.contact-content p {
+    color: #cbd5e1;
+    font-size: 20px;
+    line-height: 1.8;
+    margin-bottom: 35px;
 }
 
-.social-links{
-    margin-top:35px;
-    display:flex;
-    gap:20px;
+/* Contact Button */
+
+.contact-btn {
+    display: inline-block;
+    padding: 16px 40px;
+    background: #38bdf8;
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    font-size: 18px;
+    font-weight: 600;
+    transition: 0.3s ease;
 }
 
-.social-links a{
-    width:60px;
-    height:60px;
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    background:#1e293b;
-    border-radius:50%;
-    color:white;
-    font-size:28px;
-    text-decoration:none;
-    transition:.3s;
+.contact-btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(56, 189, 248, 0.25);
 }
 
-.social-links a:hover{
-    background:#38bdf8;
-    transform:translateY(-5px);
+/* Social Links */
+
+.social-links {
+    margin-top: 35px;
+    display: flex;
+    gap: 20px;
 }
 
-@media(max-width:768px){
+.social-links a {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #1e293b;
+    border-radius: 50%;
+    color: white;
+    font-size: 28px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
 
-    .contact-container{
-        flex-direction:column;
-        gap:50px;
+.social-links a:hover {
+    background: #38bdf8;
+    transform: translateY(-5px);
+}
+
+/* ===== RESPONSIVE CONTACT SECTION ===== */
+
+@media (max-width: 768px) {
+
+    .contact-container {
+        flex-direction: column;
+        gap: 50px;
     }
 
-    .contact-content h2{
-        font-size:36px;
+    .contact-content h2 {
+        font-size: 36px;
     }
 
-    .contact-item p{
-        font-size:20px;
-    }
-}
-.menu-btn{
-    display:none;
-    font-size:28px;
-    cursor:pointer;
-    .menu-btn{
-    position:absolute;
-    right:25px;
-    top:25px;
-}
-}
-
-@media(max-width:768px){
-
-    .menu-btn{
-        display:block;
+    .contact-content p {
+        font-size: 17px;
     }
 
-    nav ul{
-        display:none;
-        flex-direction:column;
-        width:100%;
-        margin-top:15px;
-    }
-
-    nav ul.active{
-        display:flex;
+    .contact-item p {
+        font-size: 20px;
+        overflow-wrap: anywhere;
     }
 }
+
+/* ===== HAMBURGER MENU ===== */
+
+.menu-btn {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+    position: absolute;
+    right: 25px;
+    top: 25px;
+}
+
+/* ===== RESPONSIVE NAVIGATION ===== */
+
+@media (max-width: 768px) {
+
+    .menu-btn {
+        display: block;
+    }
+
+    nav ul {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        margin-top: 15px;
+    }
+
+    nav ul.active {
+        display: flex;
+    }
+}
+
 /* INTERACTIVE FEATURES SECTION */
 
 .task-container{

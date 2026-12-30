@@ -16,26 +16,6 @@ const navMenu = document.querySelector("nav ul");
 menuBtn.addEventListener("click", () => {
     navMenu.classList.toggle("active");
 });
-// ===== Greeting Alert =====
-
-window.addEventListener("load", () => {
-
-    let hour = new Date().getHours();
-    let message = "";
-
-    if(hour < 12){
-        message = "Good Morning Akshaya!";
-    }
-    else if(hour < 18){
-        message = "Good Afternoon Akshaya!";
-    }
-    else{
-        message = "Good Evening Akshaya!";
-    }
-
-    alert(message);
-
-});
 
 
 // ===== Color Change Button =====
